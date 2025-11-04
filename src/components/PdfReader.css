@@ -1,0 +1,308 @@
+.pdf-reader-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Cairo', 'Arial', sans-serif;
+  direction: rtl;
+}
+
+.pdf-reader-header {
+  text-align: center;
+  margin-bottom: 30px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+.pdf-reader-header h2 {
+  font-size: 2.2em;
+  margin: 0 0 10px 0;
+  font-weight: bold;
+}
+
+.pdf-reader-header p {
+  font-size: 1.1em;
+  margin: 0;
+  opacity: 0.9;
+}
+
+.pdf-upload-section {
+  margin-bottom: 30px;
+}
+
+.file-upload-area {
+  position: relative;
+  border: 2px dashed #667eea;
+  border-radius: 15px;
+  padding: 40px;
+  text-align: center;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.file-upload-area:hover {
+  border-color: #764ba2;
+  background: linear-gradient(135deg, #f0f2f5 0%, #d3cfe3 100%);
+  transform: translateY(-2px);
+}
+
+.file-input {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.upload-placeholder {
+  pointer-events: none;
+}
+
+.upload-icon {
+  font-size: 3em;
+  margin-bottom: 15px;
+}
+
+.upload-placeholder h3 {
+  font-size: 1.5em;
+  color: #333;
+  margin: 0 0 10px 0;
+}
+
+.upload-placeholder p {
+  color: #666;
+  margin: 0 0 10px 0;
+  font-size: 1.1em;
+}
+
+.upload-placeholder small {
+  color: #999;
+  font-size: 0.9em;
+}
+
+.error-message {
+  background: linear-gradient(135deg, #ff6b6b 0%, #ee5a52 100%);
+  color: white;
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: 20px;
+  box-shadow: 0 4px 15px rgba(255, 107, 107, 0.3);
+}
+
+.password-input-section {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+  align-items: center;
+}
+
+.password-input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1em;
+  font-family: inherit;
+}
+
+.password-submit-btn {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 1em;
+}
+
+.password-submit-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.loading-section {
+  text-align: center;
+  padding: 40px;
+  background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+  border-radius: 15px;
+  margin-bottom: 30px;
+}
+
+.loading-spinner {
+  width: 50px;
+  height: 50px;
+  border: 4px solid #f3f3f3;
+  border-top: 4px solid #667eea;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 20px auto;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.loading-text {
+  font-size: 1.1em;
+  color: #333;
+  margin: 0;
+  font-weight: 500;
+}
+
+.extracted-text-section,
+.summary-section {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e1e8ed;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #f0f2f5;
+}
+
+.section-header h3 {
+  margin: 0;
+  color: #333;
+  font-size: 1.4em;
+  font-weight: bold;
+}
+
+.download-btn {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 1em;
+  font-weight: 500;
+}
+
+.download-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+.text-content {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #e9ecef;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.text-content pre {
+  margin: 0;
+  font-family: 'Courier New', monospace;
+  font-size: 0.95em;
+  line-height: 1.6;
+  color: #333;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+.summary-content {
+  background: linear-gradient(135deg, #e8f5e8 0%, #f0f8f0 100%);
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #d4edda;
+}
+
+.summary-content p {
+  margin: 0;
+  font-size: 1.1em;
+  line-height: 1.7;
+  color: #155724;
+  font-weight: 500;
+}
+
+.pdf-info-section {
+  background: linear-gradient(135deg, #fff5f5 0%, #f0f8ff 100%);
+  border: 1px solid #ffeaa7;
+  border-radius: 15px;
+  padding: 25px;
+  margin-top: 30px;
+}
+
+.pdf-info-section h4 {
+  margin: 0 0 15px 0;
+  color: #333;
+  font-size: 1.3em;
+  font-weight: bold;
+}
+
+.pdf-info-section ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pdf-info-section li {
+  padding: 8px 0;
+  font-size: 1em;
+  color: #555;
+  border-bottom: 1px solid rgba(255, 234, 167, 0.3);
+}
+
+.pdf-info-section li:last-child {
+  border-bottom: none;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .pdf-reader-container {
+    padding: 15px;
+  }
+
+  .pdf-reader-header {
+    padding: 20px;
+  }
+
+  .pdf-reader-header h2 {
+    font-size: 1.8em;
+  }
+
+  .section-header {
+    flex-direction: column;
+    gap: 15px;
+    align-items: stretch;
+  }
+
+  .file-upload-area {
+    padding: 30px 20px;
+  }
+
+  .password-input-section {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 480px) {
+  .pdf-reader-header h2 {
+    font-size: 1.5em;
+  }
+
+  .upload-icon {
+    font-size: 2.5em;
+  }
+
+  .text-content {
+    max-height: 300px;
+  }
+}

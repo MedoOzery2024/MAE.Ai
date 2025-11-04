@@ -1,0 +1,401 @@
+/* 
+Database Manager Component Styles
+Modern, Fast, and Beautiful Database Interface
+*/
+
+.database-manager {
+  direction: rtl;
+  font-family: 'Segoe UI', 'Tahoma', 'Geneva', 'Verdana', sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+/* Header Styles */
+.database-manager .bg-gradient-to-r {
+  background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 50%, #ec4899 100%);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+/* Card Styles */
+.database-manager .bg-white {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease;
+}
+
+.database-manager .bg-white:hover {
+  background: rgba(255, 255, 255, 0.98);
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+/* Stats Cards Animation */
+.database-manager .bg-white.rounded-lg {
+  animation: slideInUp 0.6s ease-out;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.database-manager .bg-white.rounded-lg:hover {
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.15), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Upload Area Styles */
+.database-manager .border-dashed {
+  border: 3px dashed #93c5fd;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.database-manager .border-dashed::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(147, 197, 253, 0.2), transparent);
+  transition: left 0.6s ease;
+}
+
+.database-manager .border-dashed:hover::before {
+  left: 100%;
+}
+
+.database-manager .border-dashed:hover {
+  border-color: #3b82f6;
+  background: linear-gradient(135deg, #dbeafe 0%, #e0f2fe 100%);
+  box-shadow: inset 0 0 20px rgba(59, 130, 246, 0.1);
+}
+
+/* Input Styles */
+.database-manager input[type="text"],
+.database-manager select {
+  background: rgba(255, 255, 255, 0.9);
+  border: 2px solid #e5e7eb;
+  transition: all 0.3s ease;
+  font-size: 14px;
+}
+
+.database-manager input[type="text"]:focus,
+.database-manager select:focus {
+  background: rgba(255, 255, 255, 1);
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+  outline: none;
+}
+
+.database-manager input[type="text"]::placeholder {
+  color: #9ca3af;
+  text-align: right;
+}
+
+/* Button Styles */
+.database-manager button {
+  transition: all 0.2s ease;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+}
+
+.database-manager button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.database-manager button:active {
+  transform: translateY(0);
+}
+
+/* File List Styles */
+.database-manager .divide-y > div {
+  transition: all 0.2s ease;
+  border-right: 3px solid transparent;
+}
+
+.database-manager .divide-y > div:hover {
+  background: linear-gradient(90deg, rgba(59, 130, 246, 0.05) 0%, rgba(59, 130, 246, 0.02) 100%);
+  border-right-color: #3b82f6;
+  transform: translateX(-2px);
+}
+
+/* Icon Animations */
+.database-manager .w-8 {
+  transition: all 0.3s ease;
+}
+
+.database-manager .w-8:hover {
+  transform: rotate(10deg) scale(1.1);
+}
+
+.database-manager .w-4 {
+  transition: all 0.2s ease;
+}
+
+.database-manager .w-4:hover {
+  transform: scale(1.2);
+}
+
+/* Loading Animation */
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.database-manager .animate-spin {
+  animation: spin 1s linear infinite;
+}
+
+/* Progress Bar for Storage */
+.database-manager .bg-gradient-to-r {
+  position: relative;
+  overflow: hidden;
+}
+
+.database-manager .bg-gradient-r {
+  position: relative;
+}
+
+.database-manager .bg-gradient-r::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(90deg, #10b981, #3b82f6, #8b5cf6, #ef4444);
+  opacity: 0.1;
+  animation: shimmer 2s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+  0%, 100% {
+    opacity: 0.1;
+  }
+  50% {
+    opacity: 0.3;
+  }
+}
+
+/* Message Styles */
+.database-manager .bg-red-50 {
+  background: linear-gradient(135deg, #fef2f2 0%, #fee2e2 100%);
+  border: 1px solid #fecaca;
+  animation: shake 0.5s ease-in-out;
+}
+
+.database-manager .bg-green-50 {
+  background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+  border: 1px solid #bbf7d0;
+  animation: pulse 0.5s ease-in-out;
+}
+
+@keyframes shake {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-5px);
+  }
+  75% {
+    transform: translateX(5px);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}
+
+/* File Type Indicators */
+.database-manager .text-blue-500 {
+  color: #3b82f6;
+  background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%);
+  padding: 8px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(59, 130, 246, 0.2);
+}
+
+.database-manager .text-green-500 {
+  color: #10b981;
+  background: linear-gradient(135deg, #d1fae5 0%, #a7f3d0 100%);
+  padding: 8px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(16, 185, 129, 0.2);
+}
+
+.database-manager .text-purple-500 {
+  color: #8b5cf6;
+  background: linear-gradient(135deg, #e9d5ff 0%, #d8b4fe 100%);
+  padding: 8px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(139, 92, 246, 0.2);
+}
+
+.database-manager .text-gray-500 {
+  color: #6b7280;
+  background: linear-gradient(135deg, #f3f4f6 0%, #e5e7eb 100%);
+  padding: 8px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(107, 114, 128, 0.2);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .database-manager {
+    padding: 1rem;
+  }
+  
+  .database-manager .bg-gradient-to-r {
+    padding: 1.5rem;
+  }
+  
+  .database-manager .grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  .database-manager .divide-y > div {
+    padding: 1rem;
+  }
+  
+  .database-manager .flex {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  
+  .database-manager .space-x-4 > * + * {
+    margin-right: 0;
+    margin-top: 0.5rem;
+  }
+}
+
+/* Dark Mode Support */
+@media (prefers-color-scheme: dark) {
+  .database-manager {
+    background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+  }
+  
+  .database-manager .bg-white {
+    background: rgba(30, 41, 59, 0.95);
+    color: #e2e8f0;
+    border-color: rgba(148, 163, 184, 0.2);
+  }
+  
+  .database-manager .text-gray-900 {
+    color: #e2e8f0;
+  }
+  
+  .database-manager .text-gray-600 {
+    color: #94a3b8;
+  }
+  
+  .database-manager .text-gray-500 {
+    color: #64748b;
+  }
+  
+  .database-manager input[type="text"],
+  .database-manager select {
+    background: rgba(30, 41, 59, 0.8);
+    color: #e2e8f0;
+    border-color: #475569;
+  }
+  
+  .database-manager input[type="text"]:focus,
+  .database-manager select:focus {
+    background: rgba(30, 41, 59, 1);
+    border-color: #3b82f6;
+  }
+}
+
+/* Print Styles */
+@media print {
+  .database-manager {
+    background: white !important;
+  }
+  
+  .database-manager .bg-gradient-to-r {
+    background: #f8fafc !important;
+    color: #1e293b !important;
+  }
+  
+  .database-manager button {
+    display: none !important;
+  }
+}
+
+/* Accessibility Improvements */
+.database-manager button:focus-visible {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}
+
+.database-manager input[type="text"]:focus-visible,
+.database-manager select:focus-visible {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+  .database-manager {
+    background: white !important;
+  }
+  
+  .database-manager .bg-white {
+    border: 2px solid #000 !important;
+    background: white !important;
+  }
+  
+  .database-manager button {
+    border: 2px solid #000 !important;
+  }
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  .database-manager *,
+  .database-manager *::before,
+  .database-manager *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Custom Scrollbar */
+.database-manager::-webkit-scrollbar {
+  width: 8px;
+}
+
+.database-manager::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 4px;
+}
+
+.database-manager::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+  border-radius: 4px;
+}
+
+.database-manager::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+}

@@ -1,0 +1,51 @@
+{
+  "name": "medo-ai-backend",
+  "version": "1.0.0",
+  "description": "Fast, Modern Backend API for Medo.Ai Database System",
+  "main": "api-server.js",
+  "scripts": {
+    "start": "node api-server.js",
+    "dev": "nodemon api-server.js",
+    "setup": "node setup.js",
+    "test": "jest",
+    "build": "echo 'No build needed for Node.js backend'"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.38.5",
+    "axios": "^1.6.2",
+    "compression": "^1.7.4",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.1.5",
+    "fs-extra": "^11.1.1",
+    "helmet": "^7.1.0",
+    "morgan": "^1.10.0",
+    "multer": "^1.4.5-lts.1",
+    "openai": "^4.20.1",
+    "pdf-lib": "^1.17.1",
+    "sharp": "^0.32.6",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.0.2",
+    "supertest": "^6.3.3"
+  },
+  "keywords": [
+    "ai",
+    "database",
+    "api",
+    "file-management",
+    "medo-ai",
+    "speech-recognition",
+    "text-processing",
+    "pdf-processing",
+    "image-processing"
+  ],
+  "author": "محمود محمد محمود أبو الفتوح أحمد العزيري",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

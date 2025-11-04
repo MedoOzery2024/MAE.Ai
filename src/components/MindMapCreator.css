@@ -1,0 +1,399 @@
+/* Mind Map Creator Styles */
+.mind-map-creator {
+  padding: 2rem;
+  background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+  color: #d4af37;
+  min-height: 100vh;
+  font-family: 'Cairo', 'Arial', sans-serif;
+}
+
+/* Header Section */
+.mmc-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.mmc-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  background: linear-gradient(45deg, #d4af37, #f4d03f);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.mmc-description {
+  font-size: 1.1rem;
+  color: #b0b0b0;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Upload Section */
+.mmc-upload-section {
+  background: rgba(26, 26, 26, 0.8);
+  border: 2px solid #d4af37;
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  backdrop-filter: blur(10px);
+}
+
+.mmc-file-input-container {
+  position: relative;
+  margin-bottom: 1.5rem;
+}
+
+.mmc-file-input {
+  display: none;
+}
+
+.mmc-upload-button {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: linear-gradient(45deg, #d4af37, #f4d03f);
+  color: #000;
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+  justify-content: center;
+}
+
+.mmc-upload-button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(212, 175, 55, 0.3);
+}
+
+.mmc-upload-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Selected Files Display */
+.mmc-selected-files {
+  margin: 1.5rem 0;
+  padding: 1rem;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 8px;
+  border-left: 4px solid #d4af37;
+}
+
+.mmc-selected-files h4 {
+  margin-bottom: 1rem;
+  color: #f4d03f;
+  font-size: 1.1rem;
+}
+
+.mmc-file-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 6px;
+  margin-bottom: 0.5rem;
+}
+
+.mmc-file-name {
+  color: #d4af37;
+  font-weight: 500;
+  flex: 1;
+}
+
+.mmc-file-size {
+  color: #b0b0b0;
+  font-size: 0.9rem;
+  background: rgba(0, 0, 0, 0.3);
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+}
+
+/* Process Button */
+.mmc-process-button {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: linear-gradient(45deg, #d4af37, #f4d03f);
+  color: #000;
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+  justify-content: center;
+}
+
+.mmc-process-button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(212, 175, 55, 0.4);
+}
+
+.mmc-process-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.mmc-spinner {
+  width: 20px;
+  height: 20px;
+  border: 2px solid transparent;
+  border-top: 2px solid #000;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Error Display */
+.mmc-error {
+  background: rgba(239, 68, 68, 0.1);
+  border: 1px solid #ef4444;
+  color: #ef4444;
+  padding: 1rem;
+  border-radius: 8px;
+  margin: 1rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+/* Result Section */
+.mmc-result-section {
+  background: rgba(26, 26, 26, 0.8);
+  border: 2px solid #d4af37;
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  backdrop-filter: blur(10px);
+}
+
+.mmc-canvas-container {
+  background: #000;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 2rem;
+  text-align: center;
+  border: 1px solid #d4af37;
+}
+
+.mmc-canvas {
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+  border: 1px solid #444;
+}
+
+/* Export Buttons */
+.mmc-export-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.mmc-export-pdf,
+.mmc-export-ppt {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: linear-gradient(45deg, #d4af37, #f4d03f);
+  color: #000;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 140px;
+  justify-content: center;
+}
+
+.mmc-export-pdf:hover,
+.mmc-export-ppt:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(212, 175, 55, 0.3);
+}
+
+/* Info Section */
+.mmc-info {
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 8px;
+  padding: 1.5rem;
+  border-left: 4px solid #d4af37;
+}
+
+.mmc-info h4 {
+  color: #f4d03f;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.mmc-info ul {
+  list-style: none;
+  padding: 0;
+}
+
+.mmc-info li {
+  padding: 0.5rem 0;
+  color: #d4af37;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.mmc-info li:last-child {
+  border-bottom: none;
+}
+
+/* Instructions */
+.mmc-instructions {
+  background: rgba(26, 26, 26, 0.8);
+  border: 2px solid #444;
+  border-radius: 12px;
+  padding: 2rem;
+  backdrop-filter: blur(10px);
+}
+
+.mmc-instructions h3 {
+  color: #f4d03f;
+  margin-bottom: 1.5rem;
+  font-size: 1.3rem;
+  text-align: center;
+}
+
+.mmc-instructions ol {
+  color: #d4af37;
+  padding-right: 2rem;
+  line-height: 1.8;
+}
+
+.mmc-instructions li {
+  margin-bottom: 0.75rem;
+  position: relative;
+}
+
+.mmc-instructions li::before {
+  content: "●";
+  color: #f4d03f;
+  position: absolute;
+  right: -1.5rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .mind-map-creator {
+    padding: 1rem;
+  }
+
+  .mmc-title {
+    font-size: 1.5rem;
+  }
+
+  .mmc-description {
+    font-size: 1rem;
+  }
+
+  .mmc-upload-section,
+  .mmc-result-section,
+  .mmc-instructions {
+    padding: 1.5rem;
+  }
+
+  .mmc-canvas {
+    width: 100%;
+    height: auto;
+  }
+
+  .mmc-export-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .mmc-export-pdf,
+  .mmc-export-ppt {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .mmc-file-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .mmc-title {
+    font-size: 1.3rem;
+  }
+
+  .mmc-upload-button,
+  .mmc-process-button {
+    padding: 0.875rem 1.5rem;
+    font-size: 0.95rem;
+  }
+
+  .mmc-canvas-container {
+    padding: 0.5rem;
+  }
+
+  .mmc-instructions ol {
+    padding-right: 1rem;
+  }
+}
+
+/* Animation for new sections */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.mmc-result-section,
+.mmc-instructions,
+.mmc-upload-section {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+/* Loading state enhancements */
+.mmc-processing {
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+/* Custom scrollbar for dark theme */
+.mind-map-creator::-webkit-scrollbar {
+  width: 8px;
+}
+
+.mind-map-creator::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+
+.mind-map-creator::-webkit-scrollbar-thumb {
+  background: #d4af37;
+  border-radius: 4px;
+}
+
+.mind-map-creator::-webkit-scrollbar-thumb:hover {
+  background: #f4d03f;
+}

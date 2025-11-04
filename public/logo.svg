@@ -1,0 +1,60 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="documentGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#d4af37;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#f4d03f;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#b8860b;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#FFA500;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FF8C00;stop-opacity:1" />
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge> 
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background Circle -->
+  <circle cx="32" cy="32" r="30" fill="#0a0a0a" stroke="url(#goldGradient)" stroke-width="2"/>
+  
+  <!-- Document Shape -->
+  <rect x="16" y="12" width="32" height="40" rx="4" fill="#0a0a0a" stroke="#d4af37" stroke-width="2"/>
+  
+  <!-- Document Fold -->
+  <path d="M44 12L48 16L44 20V12Z" fill="url(#goldGradient)"/>
+  
+  <!-- Document Lines -->
+  <rect x="20" y="22" width="24" height="2" fill="#d4af37" rx="1"/>
+  <rect x="20" y="28" width="18" height="2" fill="#d4af37" rx="1"/>
+  <rect x="20" y="34" width="20" height="2" fill="#d4af37" rx="1"/>
+  <rect x="20" y="40" width="16" height="2" fill="#d4af37" rx="1"/>
+  
+  <!-- AI Brain Symbol -->
+  <circle cx="32" cy="38" r="8" fill="none" stroke="#d4af37" stroke-width="2"/>
+  <circle cx="32" cy="38" r="3" fill="#d4af37"/>
+  
+  <!-- AI Connections -->
+  <circle cx="28" cy="34" r="1.5" fill="#d4af37"/>
+  <circle cx="36" cy="34" r="1.5" fill="#d4af37"/>
+  <circle cx="30" cy="42" r="1.5" fill="#d4af37"/>
+  <circle cx="34" cy="42" r="1.5" fill="#d4af37"/>
+  
+  <!-- Neural Connections -->
+  <path d="M32 35L28 34M32 35L36 34M32 35L30 42M32 35L34 42" stroke="#d4af37" stroke-width="1" opacity="0.7"/>
+  
+  <!-- Sparkles -->
+  <circle cx="24" cy="16" r="1" fill="#FFD700" opacity="0.8">
+    <animate attributeName="opacity" values="0.8;1;0.8" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="40" cy="20" r="1" fill="#FFD700" opacity="0.8">
+    <animate attributeName="opacity" values="1;0.8;1" dur="1.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="36" cy="14" r="1" fill="#FFD700" opacity="0.8">
+    <animate attributeName="opacity" values="0.8;1;0.8" dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+</svg>
